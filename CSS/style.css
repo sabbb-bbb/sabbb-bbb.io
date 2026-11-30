@@ -20,8 +20,8 @@ padding: 10px;
 
 img{
     width: 100%;
-    border: 5px dashed palevioletred;
-    border-radius: 25%;
+    height: 100%;
+    border: 10px dashed palevioletred;
 }
 img:hover{
 border-color: aqua;
