@@ -15,13 +15,13 @@ background-color: chartreuse;
 padding: 10px;
 }
 #link-container a:hover{
-  border: 5px dashed palevioletred;
+  border: 5px dashed #d87093;
 }
 
 img{
     width: 100%;
     height: 100%;
-    border: 10px dashed palevioletred;
+    border: 5px dashed palevioletred;
 }
 img:hover{
 border-color: aqua;
