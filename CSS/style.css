@@ -1,6 +1,5 @@
 body{  
   color: var(--blue);
-  font-family: Cowboy;
  background-image: url('../img/background.jpg');
 }
 
@@ -9,6 +8,8 @@ body{
     flex-direction: row;
     justify-content: space-evenly;
     gap: 40px;
+    font-family: Cowboy;
+
 }
 #link-container a{
 background-color: chartreuse;
@@ -30,4 +31,5 @@ border-style: groove;
 
 h1{
     text-align: center;
+    font-family: Russian;
 }
