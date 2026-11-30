@@ -13,3 +13,19 @@ main{display: flex;
 #link-container a{
 background-color: chartreuse;
 }
+#homepage{
+text-align: center;
+font-size: 24px;
+}
+
+#homepage p{
+    border-bottom: 10px dashed greenyellow;
+}
+
+img{
+    border-radius: 50%;
+    height: 50vh;
+    width: 100%;
+    object-fit: cover;
+    object-position: top left;
+}

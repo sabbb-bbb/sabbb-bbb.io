@@ -1,6 +1,6 @@
 body{  
   color: var(--blue);
-  font-family: var(--title-font);
+  font-family: 'fonty';
  background-image: url('../img/background.jpg');
 }
 
