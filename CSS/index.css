@@ -13,7 +13,9 @@ main{display: flex;
   src:url(fontsfolder/RussianSpring-BoldItalic.ttf);
 }
 
-
+body{
+    background-image:url('../img/bgunicorns43.gif');
+}
 #link-container{
     display: flex;
     flex-direction: row;
@@ -21,7 +23,7 @@ main{display: flex;
     gap: 40px;
 }
 #link-container a{
-background-color: chartreuse;
+background-color: rgba(227, 76, 179, 0.573);
 }
 #homepage{
 text-align: center;
@@ -29,7 +31,7 @@ font-size: 24px;
 }
 
 #homepage p{
-    border-bottom: 10px dashed greenyellow;
+    border-bottom: 10px dashed rgb(241, 24, 93);
 }
 
 img{

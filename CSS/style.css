@@ -1,6 +1,5 @@
 body{  
   color: var(--blue);
- background-image: url('../img/background.jpg');
 }
 @font-face {
   font-family: 'Cowboy'; 
@@ -10,6 +9,11 @@ body{
     font-family: 'Russian';
   src:url(fontsfolder/RussianSpring-BoldItalic.ttf);
 }
+
+* {
+  cursor: url('../img/FAVICONCURSOR.PNG'), auto !important;
+}
+
 #link-container{
     display: flex;
     flex-direction: row;
@@ -19,7 +23,7 @@ body{
 
 }
 #link-container a{
-background-color: chartreuse;
+background-color: rgb(238, 25, 138);
 padding: 10px;
 }
 #link-container a:hover{

@@ -5,6 +5,9 @@ video {
     width: 100%;
 }
 
+body{
+ background-image: url('../img/bgunicorns43.gif');
+}
 #life{
 display: flex;
 flex-direction: row;
