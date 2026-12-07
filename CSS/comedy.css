@@ -44,3 +44,11 @@ a:hover{
     color: rgb(255, 2, 225);
 }
 
+iframe{
+width: 50%;
+height: min-content;
+float: left;
+
+
+
+}

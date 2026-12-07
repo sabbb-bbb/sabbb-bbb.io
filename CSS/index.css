@@ -5,11 +5,11 @@ main{display: flex;
 
 }
 @font-face {
-  font-family: Cowboy; 
+  font-family: 'Cowboy'; 
   src:url(fontsfolder/SuperHowdy.ttf); /* url of the font */
 }
 @font-face{
-    font-family: Russian;
+    font-family: 'Russian';
   src:url(fontsfolder/RussianSpring-BoldItalic.ttf);
 }
 
