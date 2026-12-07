@@ -33,7 +33,8 @@ width: 100%;
     #life p{
         font-size: 30px;
         padding: 30px;
-    }
+       }
+
 }
 
 #life a{
@@ -46,9 +47,11 @@ a:hover{
 
 iframe{
 width: 50%;
-height: min-content;
+height: 10rem;
 float: left;
-
-
-
+}
+@media (min-width: 800px) {
+       iframe{
+height: 30rem;
+}
 }
